@@ -2,14 +2,14 @@
 ## What is StarTrack?
 
 StarTrack is a modular object-oriented Python package providing functionality for Astronomical computer vision, star detection, and noise reduction. 
-* Download the Python package here: [github.com/matthiasarndt/StarTrackRepository](https://github.com/matthiasarndt/StarTrackRepository/tree/master).
+* Download the Python package here: [github.com/matthiasarndt/startrack](https://github.com/matthiasarndt/startrack/tree/master).
 * Download example astronomical data of the Iris Nebula [here](https://www.dropbox.com/scl/fo/mxfl3nmta319p3rljnxh4/AKRRT-tVfRIa9Q5t6UU0wQ0?rlkey=csu6ess8s3lqmrlomypvjw8cv&st=s7sd0zm0&dl=0) to try the code.
-* I have complied a brief slidepack on StarTrack [here](https://github.com/matthiasarndt/StarTrack/blob/main/Matthias_Arndt_Personal_Project_Python.pdf).
-* Find the change log [here](https://github.com/matthiasarndt/StarTrack/blob/main/CHANGELOG.md), and the features road map [here](https://github.com/matthiasarndt/StarTrack/blob/main/ROADMAP.md).
+* I have complied a brief slidepack on StarTrack [here](https://github.com/matthiasarndt/startrack-guide/blob/main/Matthias_Arndt_Personal_Project_Python.pdf).
+* Find the change log [here](https://github.com/matthiasarndt/startrack-guide/blob/main/CHANGELOG.md), and the features road map [here](https://github.com/matthiasarndt/startrack-guide/blob/main/ROADMAP.md).
 
 
 <p align="center">
-<img src="https://github.com/matthiasarndt/StarTrack/blob/main/figures/m82_before_after_gif.gif" width="800"/>
+<img src="https://github.com/matthiasarndt/startrack-guide/blob/main/figures/m82_before_after_gif.gif" width="800"/>
 </p>
 
 An example GIF showing a single noisy input frame, which is then aligned and stacked against ~100 other frames to produce a denoised image, and is then colour-corrected with a built-in post processor!
@@ -49,7 +49,7 @@ StarTrack combines hundreds of individual exposures of astronomical data, often 
 * It can do this across many different deep space image datasets, by assessing the properties of a star field and tuning it's computer vision parameters as needed:
 
 <p align="center">
-<img src="https://github.com/matthiasarndt/StarTrack/blob/main/figures/iris_and_horsehead.png" width="800"/>
+<img src="https://github.com/matthiasarndt/startrack-guide/blob/main/figures/iris_and_horsehead.png" width="800"/>
 </p>
 
 ## The Data Pipeline
@@ -63,7 +63,7 @@ Raw data goes through the following pipeline, concluding with the generation of 
 5.  **De-noising**: Currently WIP - with the aim to build a Variational Autoencoder CNN to compare raw data (in memory mapped form) with the final stacked image, producing "cleaned" and denoised input data. 
 
 <p align="center">
-<img src="https://github.com/matthiasarndt/StarTrack/blob/main/figures/data_pipeline.png" width="800"/>
+<img src="https://github.com/matthiasarndt/startrack-guide/blob/main/figures/data_pipeline.png" width="800"/>
 </p>
 
 ## 1. Light Frame Processing
@@ -73,7 +73,7 @@ Raw data goes through the following pipeline, concluding with the generation of 
 Light frame processing involves numerical optimisation of search parameters for a variety of algorithms. The process is captured below. Please note this page is in development, and more details will soon be added!
 
 <p align="center">
-<img src="https://github.com/matthiasarndt/StarTrack/blob/main/figures/ProcessingPipelineExample.png" width="1000"/>
+<img src="https://github.com/matthiasarndt/startrack-guide/blob/main/figures/ProcessingPipelineExample.png" width="1000"/>
 </p>
 
 ### Star Detection with Machine Learning
@@ -83,7 +83,7 @@ Unsupervised machine learning is used to determine the number of stars identifie
 The results from unsupervised learning are used to determine the centroids and bright pixel count (number of labels) in each cluster. This information is then plotted on the original monochrome frame, to show the n stars brightest stars which have been detected:  
 
 <p align="center">
-<img src="https://github.com/matthiasarndt/StarTrack/blob/main/figures/stars_detected.png" width="800"/>
+<img src="https://github.com/matthiasarndt/startrack-guide/blob/main/figures/stars_detected.png" width="800"/>
 </p>
 
 ### Star Registration & Rejection
@@ -93,7 +93,7 @@ The results from unsupervised learning are used to determine the centroids and b
 * A bounding box is drawn around each identified star, and the centre calculated based on an intensity mean average. This data is stored in a star catalogue, and is the main output of the image processing and star detection stage. The information is used in the following steps for frame alignment. 
 
 <p align="center">
-<img src="https://github.com/matthiasarndt/StarTrack/blob/main/figures/star_cataloguing.png" width="600"/>
+<img src="https://github.com/matthiasarndt/startrack-guide/blob/main/figures/star_cataloguing.png" width="600"/>
 </p>
 
 ## 2. Frame Alignment
@@ -107,7 +107,7 @@ All stars in a frame have their Euclidian vectors calculated in relation to all 
 * These stars are used to align the reference and additional frames. 
 
 <p align="center">
-<img src="https://github.com/matthiasarndt/StarTrack/blob/main/figures/alignment_addition_frame.png" width="1100"/>
+<img src="https://github.com/matthiasarndt/startrack-guide/blob/main/figures/alignment_addition_frame.png" width="1100"/>
 </p>
 
 Note that to increase the robustness and reliability of this algorithms, more stars in additional alignment frames are identified than in the reference frame:
