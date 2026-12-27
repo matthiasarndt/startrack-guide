@@ -1,7 +1,7 @@
 
 ## What is StarTrack?
 
-StarTrack is a computational astronomy programme built to process large quanttiies of raw astronomical data from telescopes. It supports star detection, image registration and correlation, integration, computer vision, and many more features. I originally developed StarTrack to process data I collected from my own telescopes (see here [here](https://github.com/matthiasarndt/astronomy/tree/main)) been developing StarTrack on and off since the summer of 2025. 
+StarTrack is a computational astronomy programme built to process large quantities of raw astronomical data from telescopes. It supports star detection, image registration and correlation, integration, computer vision, and many more features. I originally developed StarTrack to process data I had collected from my own telescopes (see here [here](https://github.com/matthiasarndt/astronomy/tree/main)). I have been developing StarTrack on and off since August 2025. 
 
 Please see relevant links below! 
 * Git Repo: [github.com/matthiasarndt/startrack](https://github.com/matthiasarndt/startrack/tree/master)
