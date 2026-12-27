@@ -6,7 +6,7 @@ StarTrack is a computational astronomy programme built to process large quanttii
 Please see relevant links below! 
 * Git Repo: [github.com/matthiasarndt/startrack](https://github.com/matthiasarndt/startrack/tree/master)
 * A slidepack with detailing how StarTrack works is can be found [here](https://github.com/matthiasarndt/startrack-guide/blob/main/Matthias_Arndt_Personal_Project_Python.pdf)
-* [Change Log](https://github.com/matthiasarndt/startrack-guide/blob/main/CHANGELOG.md)
+* [Change Log](https://github.com/matthiasarndt/startrack/blob/master/docs/CHANGELOG.md)
 * [Read Me](https://github.com/matthiasarndt/startrack/blob/master/docs/README.md)
 * [Architecture](https://github.com/matthiasarndt/startrack/blob/master/docs/ARCHITECTURE.md)
 
