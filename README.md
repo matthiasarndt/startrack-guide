@@ -1,18 +1,20 @@
 
 ## What is StarTrack?
 
-StarTrack is a modular object-oriented Python package providing functionality for Astronomical computer vision, star detection, and noise reduction. 
-* Download the Python package here: [github.com/matthiasarndt/startrack](https://github.com/matthiasarndt/startrack/tree/master).
-* Download example astronomical data of the Iris Nebula [here](https://www.dropbox.com/scl/fo/mxfl3nmta319p3rljnxh4/AKRRT-tVfRIa9Q5t6UU0wQ0?rlkey=csu6ess8s3lqmrlomypvjw8cv&st=s7sd0zm0&dl=0) to try the code.
-* I have complied a brief slidepack on StarTrack [here](https://github.com/matthiasarndt/startrack-guide/blob/main/Matthias_Arndt_Personal_Project_Python.pdf).
-* Find the change log [here](https://github.com/matthiasarndt/startrack-guide/blob/main/CHANGELOG.md), and the features road map [here](https://github.com/matthiasarndt/startrack-guide/blob/main/ROADMAP.md).
+StarTrack is a computational astronomy programme built to process large quanttiies of raw astronomical data from telescopes. It supports star detection, image registration and correlation, integration, computer vision, and many more features. I originally developed StarTrack to process data I collected from my own telescopes (see here [here](https://github.com/matthiasarndt/astronomy/tree/main)) been developing StarTrack on and off since the summer of 2025. 
 
+Please see relevant links below! 
+* Git Repo: [github.com/matthiasarndt/startrack](https://github.com/matthiasarndt/startrack/tree/master)
+* A slidepack with detailing how StarTrack works is can be found [here](https://github.com/matthiasarndt/startrack-guide/blob/main/Matthias_Arndt_Personal_Project_Python.pdf)
+* [Change Log](https://github.com/matthiasarndt/startrack-guide/blob/main/CHANGELOG.md)
+* [Read Me](https://github.com/matthiasarndt/startrack/blob/master/docs/README.md)
+* [Architecture](https://github.com/matthiasarndt/startrack/blob/master/docs/ARCHITECTURE.md)
+
+An example GIF shows how a raw input frame is then aligned and stacked against ~100 other frames to produce a denoised image, which is then colour-corrected with a built-in post processor! The galaxies seen are M81 and M82, which are ~12 million light years away.  
 
 <p align="center">
 <img src="https://github.com/matthiasarndt/startrack-guide/blob/main/figures/m82_before_after_gif.gif" width="800"/>
 </p>
-
-An example GIF showing a single noisy input frame, which is then aligned and stacked against ~100 other frames to produce a denoised image, and is then colour-corrected with a built-in post processor!
 
 ## How has it been built? 
 
@@ -22,15 +24,14 @@ An example GIF showing a single noisy input frame, which is then aligned and sta
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/opencv-%235C3EE8.svg?style=for-the-badge&logo=opencv&logoColor=white)
 
-StarTrack has been built with manually derived Computer Vision algorithms designed in Python, with NumPy, SciPy and scikit-learn. The following technologies have been inplemented: 
+StarTrack implements some of the following methods:
 * Object-Oriented Programming, Design Patterns (Pipeline), Inheritance & Composition
-* Unsupervised Machine Learning (sci-kit learn), to detect, register, and classify stars and Astronomical features.
-* Vectorised numerical methods and algorithms implemented with NumPy.
-* Optimisation techniques (SciPy), used to automatically tune Image Processing parameters to allow the code to work across a large range of different image datasets.
-* Dataclasses, to ensure a traceable flow of data and immutable inputs.
-* Parallelisation and memory management to rapidly increase processing times and reduce RAM overhead.
-* Code optimisation to reduce overall runtime.
-* Regular version controlling with Git onto GitHub
+* Unsupervised Machine Learning (sci-kit learn), to detect, register, and classify stars and Astronomical features
+* Vectorised numerical methods and algorithms implemented with NumPy
+* Optimisation techniques (SciPy), used to automatically tune Image Processing parameters to allow the code to work across a large range of different image datasets
+* Dataclasses, to ensure a traceable flow of data and immutable inputs
+* Parallelisation and memory management to rapidly increase processing times and reduce RAM overhead
+* Regular version controlling with Git
 
 ## Why build StarTrack?
 
